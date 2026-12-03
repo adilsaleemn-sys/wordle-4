@@ -3,7 +3,7 @@
     "2026-10-22": {
       "answer": "RESET",
       "date": "2026-10-22",
-      "meaning": "To set something back to the state it started in — for example, restarting a device or a game so it begins again from its original settings.",
+      "meaning": "To set something back to the state it started in \u2014 for example, restarting a device or a game so it begins again from its original settings.",
       "puzzle": 1951
     },
     "2026-10-23": {
@@ -217,30 +217,42 @@
       "puzzle": 1987
     },
     "2026-11-28": {
-      "date": "2026-11-28",
-      "puzzle": 1988,
       "answer": "WOOZY",
-      "meaning": "It describes feeling giddy and off-balance, as though you might sway or need to sit down."
+      "date": "2026-11-28",
+      "meaning": "It describes feeling giddy and off-balance, as though you might sway or need to sit down.",
+      "puzzle": 1988
     },
     "2026-11-29": {
-      "date": "2026-11-29",
-      "puzzle": 1989,
       "answer": "PEONY",
-      "meaning": "It is a much-loved spring flower with full, ruffled petals and a gentle fragrance, often cut for bouquets."
+      "date": "2026-11-29",
+      "meaning": "It is a much-loved spring flower with full, ruffled petals and a gentle fragrance, often cut for bouquets.",
+      "puzzle": 1989
     },
     "2026-11-30": {
-      "date": "2026-11-30",
-      "puzzle": 1990,
       "answer": "WORTH",
-      "meaning": "It is a word for judging value — whether something is good enough to justify the price or the trouble."
+      "date": "2026-11-30",
+      "meaning": "It is a word for judging value \u2014 whether something is good enough to justify the price or the trouble.",
+      "puzzle": 1990
     },
     "2026-12-01": {
-      "date": "2026-12-01",
-      "puzzle": 1991,
       "answer": "SAUCE",
-      "meaning": "It is often made from cooked fruit, vegetables, or cream and served alongside a main dish."
+      "date": "2026-12-01",
+      "meaning": "It is often made from cooked fruit, vegetables, or cream and served alongside a main dish.",
+      "puzzle": 1991
+    },
+    "2026-12-02": {
+      "answer": "DORKY",
+      "date": "2026-12-02",
+      "meaning": "It is said of someone who comes across as socially awkward and unfashionable, the kind of person who tries hard but misses the cool mark.",
+      "puzzle": 1992
+    },
+    "2026-12-03": {
+      "answer": "RADAR",
+      "date": "2026-12-03",
+      "meaning": "It helps people track moving objects in the sky or on the road by using invisible waves that bounce back.",
+      "puzzle": 1993
     }
   },
   "site": "wordlehiint.com",
-  "updated": "2026-12-01"
+  "updated": "2026-12-03"
 }
