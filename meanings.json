@@ -1,4 +1,6 @@
 {
+  "site": "wordlehiint.com",
+  "updated": "2026-12-05",
   "days": {
     "2026-10-22": {
       "answer": "RESET",
@@ -257,8 +259,12 @@
       "date": "2026-12-04",
       "meaning": "It can mean a heated struggle where opponents push against each other, each one trying to come out on top.",
       "puzzle": 1994
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "puzzle": 1995,
+      "answer": "CRESS",
+      "meaning": "It is a crisp green leaf with a gentle peppery flavour, usually eaten raw in salads or layered into a sandwich."
     }
-  },
-  "site": "wordlehiint.com",
-  "updated": "2026-12-04"
+  }
 }
