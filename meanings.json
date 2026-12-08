@@ -3,7 +3,7 @@
     "2026-10-22": {
       "answer": "RESET",
       "date": "2026-10-22",
-      "meaning": "To set something back to the state it started in — for example, restarting a device or a game so it begins again from its original settings.",
+      "meaning": "To set something back to the state it started in \u2014 for example, restarting a device or a game so it begins again from its original settings.",
       "puzzle": 1951
     },
     "2026-10-23": {
@@ -231,7 +231,7 @@
     "2026-11-30": {
       "answer": "WORTH",
       "date": "2026-11-30",
-      "meaning": "It is a word for judging value — whether something is good enough to justify the price or the trouble.",
+      "meaning": "It is a word for judging value \u2014 whether something is good enough to justify the price or the trouble.",
       "puzzle": 1990
     },
     "2026-12-01": {
@@ -271,12 +271,18 @@
       "puzzle": 1996
     },
     "2026-12-07": {
-      "date": "2026-12-07",
-      "puzzle": 1997,
       "answer": "DIODE",
-      "meaning": "It is a tiny component found in radios, chargers and lights that only allows power to travel a single way through a circuit."
+      "date": "2026-12-07",
+      "meaning": "It is a tiny component found in radios, chargers and lights that only allows power to travel a single way through a circuit.",
+      "puzzle": 1997
+    },
+    "2026-12-08": {
+      "answer": "SMOKY",
+      "date": "2026-12-08",
+      "meaning": "It is used for food or a place that tastes or smells of wood fire.",
+      "puzzle": 1998
     }
   },
   "site": "wordlehiint.com",
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
