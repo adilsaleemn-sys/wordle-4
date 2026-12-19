@@ -341,8 +341,14 @@
       "puzzle": 2008,
       "answer": "TREAD",
       "meaning": "It is what you do when you step on something while walking."
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "puzzle": 2009,
+      "answer": "STUCK",
+      "meaning": "It can describe something wedged tightly where it is, with no way to shift it loose."
     }
   },
   "site": "wordlehiint.com",
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
