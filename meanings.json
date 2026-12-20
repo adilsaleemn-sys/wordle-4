@@ -325,30 +325,36 @@
       "puzzle": 2005
     },
     "2026-12-16": {
-      "date": "2026-12-16",
-      "puzzle": 2006,
       "answer": "LAYUP",
-      "meaning": "It is the simple shot a basketball player takes near the rim at the end of a drive toward the hoop."
+      "date": "2026-12-16",
+      "meaning": "It is the simple shot a basketball player takes near the rim at the end of a drive toward the hoop.",
+      "puzzle": 2006
     },
     "2026-12-17": {
-      "date": "2026-12-17",
-      "puzzle": 2007,
       "answer": "VROOM",
-      "meaning": "It is the noise you hear when a motor revs up and a vehicle races away."
+      "date": "2026-12-17",
+      "meaning": "It is the noise you hear when a motor revs up and a vehicle races away.",
+      "puzzle": 2007
     },
     "2026-12-18": {
-      "date": "2026-12-18",
-      "puzzle": 2008,
       "answer": "TREAD",
-      "meaning": "It is what you do when you step on something while walking."
+      "date": "2026-12-18",
+      "meaning": "It is what you do when you step on something while walking.",
+      "puzzle": 2008
     },
     "2026-12-19": {
-      "date": "2026-12-19",
-      "puzzle": 2009,
       "answer": "STUCK",
-      "meaning": "It can describe something wedged tightly where it is, with no way to shift it loose."
+      "date": "2026-12-19",
+      "meaning": "It can describe something wedged tightly where it is, with no way to shift it loose.",
+      "puzzle": 2009
+    },
+    "2026-12-20": {
+      "answer": "NEXUS",
+      "date": "2026-12-20",
+      "meaning": "It can refer to the main hub where many paths, systems, or relationships meet and join.",
+      "puzzle": 2010
     }
   },
   "site": "wordlehiint.com",
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
