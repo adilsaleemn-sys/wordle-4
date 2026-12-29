@@ -3,7 +3,7 @@
     "2026-10-22": {
       "answer": "RESET",
       "date": "2026-10-22",
-      "meaning": "To set something back to the state it started in \u2014 for example, restarting a device or a game so it begins again from its original settings.",
+      "meaning": "To set something back to the state it started in — for example, restarting a device or a game so it begins again from its original settings.",
       "puzzle": 1951
     },
     "2026-10-23": {
@@ -231,7 +231,7 @@
     "2026-11-30": {
       "answer": "WORTH",
       "date": "2026-11-30",
-      "meaning": "It is a word for judging value \u2014 whether something is good enough to justify the price or the trouble.",
+      "meaning": "It is a word for judging value — whether something is good enough to justify the price or the trouble.",
       "puzzle": 1990
     },
     "2026-12-01": {
@@ -401,8 +401,14 @@
       "date": "2026-12-28",
       "meaning": "It refers to a mix of rain and snow that comes down as small pieces of ice.",
       "puzzle": 2018
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "puzzle": 2019,
+      "answer": "IMPLY",
+      "meaning": "It is used for giving a clue about something without putting it into direct words."
     }
   },
   "site": "wordlehiint.com",
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
